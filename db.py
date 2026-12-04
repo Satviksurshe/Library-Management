@@ -4,7 +4,7 @@ import mysql.connector
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "root",
+    "password": "your_password",
     "database": "library_management",
 }
 # --------------------------------------------------------

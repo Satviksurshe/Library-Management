@@ -5,7 +5,7 @@ import mysql.connector
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "root",
+    "password": "your_password",
 }
 DB_NAME = "library_management"
 CSV_FOLDER = "."  # folder that holds the 5 CSV files
